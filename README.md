@@ -69,13 +69,13 @@ The annotation license covers only rights held by the MUGEN contributors in the 
 ## Citation
 
 ```bibtex
-@misc{tan2026mugeninteractivepanoramicworld,
-      title={MUGEN: Interactive Panoramic World Exploration via Camera Control},
-      author={Jiaming Tan and Zhen Li and Shuwei Shi and Minggui Teng and Siqi Yang and Yuwei Wu and Bo Zheng and Chuanhao Li and Kaipeng Zhang},
-      year={2026},
-      eprint={2609.38077},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2609.38077},
+@inproceedings{tan2026interactive,
+  title={Interactive Panoramic World Exploration via Camera Control},
+  author={Tan, Jiaming and Li, Zhen and Shi, Shuwei and Teng, Minggui and Yang, Siqi and Wu, Yuwei and Zheng, Bo and Zhang, Kaipeng and Li, Chuanhao},
+  booktitle={Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  pages={1--11},
+  year={2026},
+  publisher={ACM},
+  doi={10.1145/3829340.3842301}
 }
 ```
